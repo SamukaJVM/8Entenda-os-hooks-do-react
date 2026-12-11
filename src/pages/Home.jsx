@@ -1,3 +1,4 @@
+import HookUseReducer from "../components/HookUseReducer";
 import HookUseState from "../components/HookUseState";
 
 const Home = () => {
@@ -5,6 +6,7 @@ const Home = () => {
     return (
         <>
             <HookUseState />
+            <HookUseReducer/>
         </>
     );
 };
